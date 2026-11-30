@@ -108,6 +108,7 @@ Feel free to fork, share, and contribute any additional tools or insights.
 |-------|-------------|------|
 | [Crypto Investigation 101 – CipherTrace](https://ciphertrace.com/crypto-investigation-101/) | Step-by-step intro for tracing wallets | 🧠 |
 | [Elliptic Investigator Casebook](https://www.elliptic.co/blog) | Real-world crypto tracing examples | 🧠 |
+| [H1DR4 USDC forfeiture schedule walkthrough](https://h1dr4.dev/cases/read?type=dossier&id=27493cb0-ffb9-490d-a03c-ef7b81860304&tip=754) | Compares a public court schedule with issuer balances and blocklist status at recorded block heights | 🧠 |
 | [How to Investigate a Bitcoin Address](https://oxt.me/articles/how_to_investigate_a_bitcoin_address) | Deep dive using OXT and clustering | 🧠 🛠️ |
 | [[ADDRESS]-block]() | Identify information related to the address but not indexed by common search engines | 🧠 |
 | [site:[url of interest] [ADDRESS]-block]() | 	help to find information about an address on a target url of interest | 🧠 |
