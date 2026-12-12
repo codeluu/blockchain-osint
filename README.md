@@ -47,6 +47,7 @@ Feel free to fork, share, and contribute any additional tools or insights.
 | Name | Description | Tags |
 |------|-------------|------|
 | [Breadcrumbs](https://breadcrumbs.app) | Trace and visualize crypto wallet transactions | 🛠️ 🧩 |
+| [UserSearch](https://usersearch.com/) | Cryptocurrency and identity searches with integrated premium OSINT data, cases and reports. Full access requires an account and premium data is paid. | 🛠️ |
 | [Lightning Decoder](https://lightningdecoder.com) | Decode Lightning Network Requests | 🔍 🧰 🕵️|
 | [Scorechain](https://www.scorechain.com) | Compliance & investigation platform | 🛡 |
 | [Chainalysis](https://www.chainalysis.com) | Insightful case studies, trends, and analysis | 🧠 🛡 |
