@@ -80,6 +80,7 @@ Feel free to fork, share, and contribute any additional tools or insights.
 | [Scam Search](https://scamsearch.io/) | Scam Search | 🔍 |
 | [Scam Alerts](https://scam-alert.io/) | Scam Alerts | 🔍 |
 | [Scam Wallets](https://checkcryptoaddress.com/scam-wallets) | Scam Wallets | 🔍 |
+| [Open Blockchain AML](https://github.com/randomfish-svg/Open-Blockchain-AML) | Screen wallets against OFAC, EU and UK sanctions lists and inspect direct counterparties in a transaction graph | 🛡 🛠️ 🧩 |
 
 
 
